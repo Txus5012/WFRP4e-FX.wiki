@@ -20,4 +20,5 @@ Then click in the Merge button (as the warning says, pressing the overwrite butt
 
 ![Active Effects](https://user-images.githubusercontent.com/87753744/174762708-4306cf0e-0e16-4fbc-b2dd-b3418950456f.jpg)
 
-To delete a specific effect, just delete it from the Active Effects tab and Submit.
+## Delete Effects
+To delete a specific effect, just remove it from the Active Effects tab and Submit.
