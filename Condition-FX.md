@@ -22,3 +22,13 @@ Then click in the Merge button (as the warning says, pressing the overwrite butt
 
 ## Delete Effects
 To delete a specific effect, just remove it from the Active Effects tab and Submit.
+
+## Token must be Selected
+
+The animation is applied to selected tokens. So if you want to use an effect that applies a Condition ("Apply Lore of Fire" button, for example). You should Select and Target the token(s) to show the animation.
+
+## Compatibility with Combat Carousel
+
+If you are using Combat Carousel module, uncheck Control Active Combatant's Token or the effect will always be applied to the active combatant.
+![CC](https://user-images.githubusercontent.com/87753744/178443373-04f39b33-2aec-4a92-a797-4500e55eb076.jpg)
+ 
