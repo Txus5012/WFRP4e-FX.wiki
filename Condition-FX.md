@@ -1,6 +1,6 @@
 ## Dependencies
 
-This part of the module requires the modules [Token Magic FX](https://github.com/Feu-Secret/Tokenmagic) and [Automated Animations](https://github.com/otigon/automated-jb2a-animations).
+This part of the module requires the modules [Token Magic FX](https://github.com/Feu-Secret/Tokenmagic), [Automated Animations](https://github.com/otigon/automated-jb2a-animations) with its dependencies and [Advanced Macros](https://github.com/League-of-Foundry-Developers/fvtt-advanced-macros).
 
 ## Import Macros
 First Right-click in the  WFRP4e FX Macros compendium and Import All Content. You don't need to place any of these macros in the Macro Bar, but they must be in your world's database.
