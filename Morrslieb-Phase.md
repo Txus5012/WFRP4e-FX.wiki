@@ -7,3 +7,4 @@ To remove the filter use the "Morrslieb Phase" macro again.
 You can use the "Toggle Morrslieb" macro to turn the effect on/off at any moment. It's actually the same as pressing the Morrslieb button.
 
 *I created two tables, one in English and one in Spanish. You only have to import the one in your prefered language. Even if you import both, the macro will roll in the table of the same language as your Foundry settings. It will roll in the English table if you use another language.
+**Update**: Since v1.1.4 there is also a Polish table. Thanks to silentmark!
