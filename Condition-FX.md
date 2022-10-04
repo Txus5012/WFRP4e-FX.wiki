@@ -14,7 +14,7 @@ Configure Settings => Module Settings => Automated Animations => Configure Autom
 
 ![Merge](https://user-images.githubusercontent.com/87753744/174759510-24a8b9b5-be73-4b23-9c7f-5ee2717b56ac.jpg)
 
-Pick one of the files I added inside the module. They are in the modules\wfrp4e-fx\autoanimations folder. There is an English and a Spanish file, choose the latter if you are using my [spanish translation of the system](https://github.com/Txus5012/WFRP4e-Castellano).
+Pick one of the files I added inside the module. They are in the modules\wfrp4e-fx\autoanimations folder. There is an English and a Spanish file, choose the latter if you are using my [spanish translation of the system](https://github.com/Txus5012/WFRP4e-Castellano). **Update**: Since v1.1.4 there is a Polish file too. Thanks to silentmark!
 
 Then click in the Merge button (as the warning says, pressing the overwrite button will delete your existing menu). The effects are now added in the Active Effects tab and ready to use.
 
