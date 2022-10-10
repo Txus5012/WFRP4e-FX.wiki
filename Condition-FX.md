@@ -10,15 +10,20 @@ First Right-click in the  WFRP4e FX Macros compendium and Import All Content. Yo
 ## Autorecognition Menu
 Then you must add these macros to the autorecognition menu of Automated Animations.
 
-Configure Settings => Module Settings => Automated Animations => Configure Automated Animations => Overwrite/Merge Menu
+Configure Settings => Module Settings => Automated Animations => Configure Automated Animations => Menu Manager => Merge Menu
 
-![Merge](https://user-images.githubusercontent.com/87753744/174759510-24a8b9b5-be73-4b23-9c7f-5ee2717b56ac.jpg)
+![Automatic Recognition](https://user-images.githubusercontent.com/87753744/194919140-69ac194f-3c1a-4a51-9d2f-7445eb5fd1ac.jpg)
 
 Pick one of the files I added inside the module. They are in the modules\wfrp4e-fx\autoanimations folder. There is an English and a Spanish file, choose the latter if you are using my [spanish translation of the system](https://github.com/Txus5012/WFRP4e-Castellano). **Update**: Since v1.1.4 there is a Polish file too. Thanks to silentmark!
 
-Then click in the Merge button (as the warning says, pressing the overwrite button will delete your existing menu). The effects are now added in the Active Effects tab and ready to use.
+In Choose Menus Import select only "Active Effects", selecting any other option will throw an error.
 
-![Active Effects](https://user-images.githubusercontent.com/87753744/174762708-4306cf0e-0e16-4fbc-b2dd-b3418950456f.jpg)
+![A-A Import](https://user-images.githubusercontent.com/87753744/194919397-59c6bda1-4234-46fa-8cf3-d0780618fd1e.jpg)
+
+The effects are now added in the Active Effects tab and ready to use.
+
+![A-A Import Result](https://user-images.githubusercontent.com/87753744/194919374-7135c8b9-d222-41bc-9524-4b686c3aa441.jpg)
+
 
 ## Delete Effects
 To delete a specific effect, just remove it from the Active Effects tab and Submit.
