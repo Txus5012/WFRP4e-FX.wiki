@@ -28,9 +28,14 @@ The effects are now added in the Active Effects tab and ready to use.
 ## Delete Effects
 To delete a specific effect, just remove it from the Active Effects tab and Submit.
 
+## Affect light and vision
+Since version 1.1.5 there is a module setting that makes light and vision changes optional. Active by default.
+
+So far it only affects the Ablaze condition creating a light source or not.
+
 ## Token must be Selected
 
-The animation is applied to selected tokens. So if you want to use an effect that applies a Condition ("Apply Lore of Fire" button, for example). You should Select and Target the token(s) to show the animation.
+The animation is applied to selected tokens. So if you want to use an effect that applies a Condition ("Apply Lore of Fire" button, for example). You should **Select and Target** the token(s) to show the animation.
 
 ## Compatibility with Combat Carousel
 
