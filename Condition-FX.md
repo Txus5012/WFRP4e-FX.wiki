@@ -3,10 +3,13 @@
 This part of the module requires the modules [Token Magic FX](https://github.com/Feu-Secret/Tokenmagic), [Automated Animations](https://github.com/otigon/automated-jb2a-animations) with its dependencies and [Advanced Macros](https://github.com/League-of-Foundry-Developers/fvtt-advanced-macros).
 
 ## Import Macros
-First Right-click in the  WFRP4e FX Macros compendium and Import All Content. You don't need to place any of these macros in the Macro Bar, but they must be in your world's database.
+You can import the macros using the [Adventure compendium](https://github.com/Txus5012/WFRP4e-FX/wiki/Adventure-Compendiums).
+
+If you prefer to install them manually: Right-click in the  WFRP4e FX Macros compendium and Import All Content.
 
 ![Import](https://user-images.githubusercontent.com/87753744/174758642-15635fd7-6591-46dd-ac0a-e9f54a5f59cf.jpg)
 
+You don't need to place any of these macros in the Macro Bar, but they must be in your world's database.
 ## Autorecognition Menu
 Then you must add these macros to the autorecognition menu of Automated Animations.
 
