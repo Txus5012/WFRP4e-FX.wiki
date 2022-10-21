@@ -1,4 +1,4 @@
-The module consists in a table* an two macros. Import all of them to your world ("Toggle Morrslieb" macro is optional).
+The module consists in a table* an two macros. Import all of them to your world ("Toggle Morrslieb" macro is optional). You can also use the [Adventure compendium](https://github.com/Txus5012/WFRP4e-FX/wiki/Adventure-Compendiums) of your preferred language to import them.
 
 After that, just use the "Morrslieb Phase" macro to roll on the table. If the result is "Full Moon", it will automatically apply the Morrslieb filter. If you have FX Master module installed and active you will see a nice transition. Don't use the macro again untill the transition is over to avoid issues.
 ![Morrslieb Phase](https://user-images.githubusercontent.com/87753744/171131896-974097b7-f6f4-4852-9594-31aba67ef17c.jpg)
