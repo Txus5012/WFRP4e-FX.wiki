@@ -34,7 +34,7 @@ To delete a specific effect, just remove it from the Active Effects tab and Subm
 ## Affect light and vision
 Since version 1.1.5 there is a module setting that makes light and vision changes optional. Active by default.
 
-So far it only affects the Ablaze condition creating a light source or not.
+If active, the Ablaze condition creates a light source and the Unconscious condition removes the token's sight.
 
 ## Token must be Selected
 
